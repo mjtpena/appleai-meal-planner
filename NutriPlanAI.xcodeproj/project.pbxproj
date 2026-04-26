@@ -1,0 +1,654 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		12884BBC4B4E1E6FC70E9037 /* MealPlanViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 473752089AEDACBA95E2A77B /* MealPlanViewModel.swift */; };
+		13CA5BECCE68C4B1C62464EA /* OnboardingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90F8A929FB7C44585B483892 /* OnboardingViewModel.swift */; };
+		2192879D2161F6FF724DF78B /* NutriPlanAI.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 6E51A6D6BBA7C6919D1584E0 /* NutriPlanAI.xcdatamodeld */; };
+		21BB80244F517F4B8F26487B /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB3E7F832C546F79BAA4815D /* RootView.swift */; };
+		2DF901D356AF834962ADD5EE /* RevenueCat in Frameworks */ = {isa = PBXBuildFile; productRef = 773A838A0D0937359C5DE34F /* RevenueCat */; };
+		2E20F559D90DE2DE174E720A /* SubscriptionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B634A668635BD192814E974 /* SubscriptionService.swift */; };
+		35225B15AC5F84C819D405BE /* GroceryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE095E2C64070F7D4C195263 /* GroceryView.swift */; };
+		352B060EE9D4E1A989CF6091 /* MealPlanViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58CF7E8194AE0D45C0EFD1FC /* MealPlanViewModelTests.swift */; };
+		3D4337062C2DE4656DE5E541 /* GroceryModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = D84D9387E8CA8E5B4E73218B /* GroceryModels.swift */; };
+		5203E9852CE0463542180F9D /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25C145C26D765305F7EB40EE /* MainTabView.swift */; };
+		56456D92553C7812E295ACD4 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B63FC6F47881CC410A01671 /* OnboardingView.swift */; };
+		6455808EB4B47BBCA45AD48C /* WeekPlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2287758252CC8C9EF8794CC5 /* WeekPlanView.swift */; };
+		808A3DEA7135F75CE0D8E63B /* ColorExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 617E3204612E83D4128BFFA8 /* ColorExtension.swift */; };
+		84E2C8C480828238969E8856 /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F0D1ABB82A86CDE5982879A /* PersistenceController.swift */; };
+		8FC8F6673467E4CFB1F9D9BE /* GroceryListService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6192E78E9D2BE90B9A2B6532 /* GroceryListService.swift */; };
+		95168DF4C8D0CB130FED5AC7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 15E74703369CF5AFF68430EE /* Assets.xcassets */; };
+		95FF754B253276F6FED5B27C /* NutritionModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4A825CA2543E06E9DA9EE91 /* NutritionModels.swift */; };
+		C56FBB8EE328AE839199CBF1 /* NutritionModelsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B29AB5C7F1CD4B5BE4BC6173 /* NutritionModelsTests.swift */; };
+		C73396A464878187511CA98D /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D12C908460478F82D7195453 /* HomeView.swift */; };
+		D27CA20EF9E46A25CCD83EC0 /* NutriPlanAIApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCDBFBB7BF64B3E2EB74B36A /* NutriPlanAIApp.swift */; };
+		D77045374DE256BAFB775473 /* MealPlanService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E394E96CA074CA459C0E65F /* MealPlanService.swift */; };
+		DC2E8FEDA45349282E62CE43 /* GroceryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABA20EAD9DB4EE217B6E3D7E /* GroceryViewModel.swift */; };
+		EE224CD39ADD25228660E69C /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E54E319D7858D4DED763CB3B /* SettingsView.swift */; };
+		FEE3BB43846035F788EBD771 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19537E794D814BBA49170D05 /* PaywallView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1A0333CAC1A3944A7DDC0D16 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4541075CB15F0CDC5F3D2B35 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2F9644712A12D0ADC4ED638F;
+			remoteInfo = NutriPlanAI;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		15E74703369CF5AFF68430EE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		19537E794D814BBA49170D05 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		1E394E96CA074CA459C0E65F /* MealPlanService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealPlanService.swift; sourceTree = "<group>"; };
+		2287758252CC8C9EF8794CC5 /* WeekPlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeekPlanView.swift; sourceTree = "<group>"; };
+		236C99341367A7C8B3CDCF3C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		25C145C26D765305F7EB40EE /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		315C63CADDE68B49D4F134C1 /* NutriPlanAI.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = NutriPlanAI.xcdatamodel; sourceTree = "<group>"; };
+		473752089AEDACBA95E2A77B /* MealPlanViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealPlanViewModel.swift; sourceTree = "<group>"; };
+		58CF7E8194AE0D45C0EFD1FC /* MealPlanViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealPlanViewModelTests.swift; sourceTree = "<group>"; };
+		5B63FC6F47881CC410A01671 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		617E3204612E83D4128BFFA8 /* ColorExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorExtension.swift; sourceTree = "<group>"; };
+		6192E78E9D2BE90B9A2B6532 /* GroceryListService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroceryListService.swift; sourceTree = "<group>"; };
+		68D66EE6B0CC9DF819BCAA9E /* NutriPlanAITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = NutriPlanAITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8B634A668635BD192814E974 /* SubscriptionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionService.swift; sourceTree = "<group>"; };
+		8F0D1ABB82A86CDE5982879A /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
+		90F8A929FB7C44585B483892 /* OnboardingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingViewModel.swift; sourceTree = "<group>"; };
+		A5A95F60C5C05B36AA5EA0AC /* NutriPlanAI.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = NutriPlanAI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		ABA20EAD9DB4EE217B6E3D7E /* GroceryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroceryViewModel.swift; sourceTree = "<group>"; };
+		AE095E2C64070F7D4C195263 /* GroceryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroceryView.swift; sourceTree = "<group>"; };
+		B29AB5C7F1CD4B5BE4BC6173 /* NutritionModelsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NutritionModelsTests.swift; sourceTree = "<group>"; };
+		BCDBFBB7BF64B3E2EB74B36A /* NutriPlanAIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NutriPlanAIApp.swift; sourceTree = "<group>"; };
+		D12C908460478F82D7195453 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		D84D9387E8CA8E5B4E73218B /* GroceryModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroceryModels.swift; sourceTree = "<group>"; };
+		DB3E7F832C546F79BAA4815D /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		E4A825CA2543E06E9DA9EE91 /* NutritionModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NutritionModels.swift; sourceTree = "<group>"; };
+		E54E319D7858D4DED763CB3B /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7331C6754019E3033DAEF788 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2DF901D356AF834962ADD5EE /* RevenueCat in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		179DDCFB5C6AEC43F44FC667 = {
+			isa = PBXGroup;
+			children = (
+				47C424A377DD1AEBF55D3596 /* NutriPlanAITests */,
+				A8F91682786049F9217FA566 /* Sources */,
+				E89F8E0E3EA0D51FC9211261 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1F58CAE892374CE2BD9619CC /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F955E51B9EEC601629424137 /* Chat */,
+				C938CE986B6EA1AD56200200 /* Grocery */,
+				975A8891734FCD34FE82FFEB /* Home */,
+				788D63B77D4F2FF7391751F1 /* MealPlan */,
+				7BDDAB0832FB71D46F73B898 /* Onboarding */,
+				D096FEC4E002E0495B19D477 /* Recipe */,
+				2AA55F24350A73950B4258A6 /* Settings */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		2A3DCD11ACC00017BCBEC0BD /* CoreData */ = {
+			isa = PBXGroup;
+			children = (
+				6E51A6D6BBA7C6919D1584E0 /* NutriPlanAI.xcdatamodeld */,
+				8F0D1ABB82A86CDE5982879A /* PersistenceController.swift */,
+			);
+			path = CoreData;
+			sourceTree = "<group>";
+		};
+		2AA55F24350A73950B4258A6 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				E54E319D7858D4DED763CB3B /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		3089AD58F83E7E0F435D14CD /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				15E74703369CF5AFF68430EE /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		45F6812ECAE2BB3293F7B15D /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				D84D9387E8CA8E5B4E73218B /* GroceryModels.swift */,
+				E4A825CA2543E06E9DA9EE91 /* NutritionModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		47C424A377DD1AEBF55D3596 /* NutriPlanAITests */ = {
+			isa = PBXGroup;
+			children = (
+				58CF7E8194AE0D45C0EFD1FC /* MealPlanViewModelTests.swift */,
+				B29AB5C7F1CD4B5BE4BC6173 /* NutritionModelsTests.swift */,
+			);
+			name = NutriPlanAITests;
+			path = NutriPlanAI/Tests/NutriPlanAITests;
+			sourceTree = "<group>";
+		};
+		7628C952304C2D3EA400A8A8 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				ABA20EAD9DB4EE217B6E3D7E /* GroceryViewModel.swift */,
+				473752089AEDACBA95E2A77B /* MealPlanViewModel.swift */,
+				90F8A929FB7C44585B483892 /* OnboardingViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		788D63B77D4F2FF7391751F1 /* MealPlan */ = {
+			isa = PBXGroup;
+			children = (
+				2287758252CC8C9EF8794CC5 /* WeekPlanView.swift */,
+			);
+			path = MealPlan;
+			sourceTree = "<group>";
+		};
+		7BDDAB0832FB71D46F73B898 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				5B63FC6F47881CC410A01671 /* OnboardingView.swift */,
+				19537E794D814BBA49170D05 /* PaywallView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		975A8891734FCD34FE82FFEB /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				D12C908460478F82D7195453 /* HomeView.swift */,
+				25C145C26D765305F7EB40EE /* MainTabView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		A0C862D99547E3762CD12471 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				617E3204612E83D4128BFFA8 /* ColorExtension.swift */,
+				236C99341367A7C8B3CDCF3C /* Info.plist */,
+				BCDBFBB7BF64B3E2EB74B36A /* NutriPlanAIApp.swift */,
+				DB3E7F832C546F79BAA4815D /* RootView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A8F91682786049F9217FA566 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				A0C862D99547E3762CD12471 /* App */,
+				2A3DCD11ACC00017BCBEC0BD /* CoreData */,
+				45F6812ECAE2BB3293F7B15D /* Models */,
+				3089AD58F83E7E0F435D14CD /* Resources */,
+				CE757AD15FB312F95618BDFD /* Services */,
+				7628C952304C2D3EA400A8A8 /* ViewModels */,
+				1F58CAE892374CE2BD9619CC /* Views */,
+			);
+			name = Sources;
+			path = NutriPlanAI/Sources;
+			sourceTree = "<group>";
+		};
+		C938CE986B6EA1AD56200200 /* Grocery */ = {
+			isa = PBXGroup;
+			children = (
+				AE095E2C64070F7D4C195263 /* GroceryView.swift */,
+			);
+			path = Grocery;
+			sourceTree = "<group>";
+		};
+		CE757AD15FB312F95618BDFD /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				6192E78E9D2BE90B9A2B6532 /* GroceryListService.swift */,
+				1E394E96CA074CA459C0E65F /* MealPlanService.swift */,
+				8B634A668635BD192814E974 /* SubscriptionService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		D096FEC4E002E0495B19D477 /* Recipe */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Recipe;
+			sourceTree = "<group>";
+		};
+		E89F8E0E3EA0D51FC9211261 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A5A95F60C5C05B36AA5EA0AC /* NutriPlanAI.app */,
+				68D66EE6B0CC9DF819BCAA9E /* NutriPlanAITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F955E51B9EEC601629424137 /* Chat */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Chat;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2F9644712A12D0ADC4ED638F /* NutriPlanAI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6968B4CD932A83C13DB06AF4 /* Build configuration list for PBXNativeTarget "NutriPlanAI" */;
+			buildPhases = (
+				DA12692012D3F50D4EA2678F /* Sources */,
+				5627962B49A308E9984F49DD /* Resources */,
+				7331C6754019E3033DAEF788 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NutriPlanAI;
+			packageProductDependencies = (
+				773A838A0D0937359C5DE34F /* RevenueCat */,
+			);
+			productName = NutriPlanAI;
+			productReference = A5A95F60C5C05B36AA5EA0AC /* NutriPlanAI.app */;
+			productType = "com.apple.product-type.application";
+		};
+		76C88842FF03D267B5137438 /* NutriPlanAITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 92A3D9E21324F39C8754A139 /* Build configuration list for PBXNativeTarget "NutriPlanAITests" */;
+			buildPhases = (
+				3F2ECAA830259FE88CF809C2 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				26B7485E79CD3903BBD806EF /* PBXTargetDependency */,
+			);
+			name = NutriPlanAITests;
+			packageProductDependencies = (
+			);
+			productName = NutriPlanAITests;
+			productReference = 68D66EE6B0CC9DF819BCAA9E /* NutriPlanAITests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4541075CB15F0CDC5F3D2B35 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					2F9644712A12D0ADC4ED638F = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = D7916A3CF6742CE51B7C7D62 /* Build configuration list for PBXProject "NutriPlanAI" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 179DDCFB5C6AEC43F44FC667;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				296FD36B61EE54590B8A2EB0 /* XCRemoteSwiftPackageReference "purchases-ios" */,
+			);
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2F9644712A12D0ADC4ED638F /* NutriPlanAI */,
+				76C88842FF03D267B5137438 /* NutriPlanAITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5627962B49A308E9984F49DD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				95168DF4C8D0CB130FED5AC7 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3F2ECAA830259FE88CF809C2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				352B060EE9D4E1A989CF6091 /* MealPlanViewModelTests.swift in Sources */,
+				C56FBB8EE328AE839199CBF1 /* NutritionModelsTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DA12692012D3F50D4EA2678F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				808A3DEA7135F75CE0D8E63B /* ColorExtension.swift in Sources */,
+				8FC8F6673467E4CFB1F9D9BE /* GroceryListService.swift in Sources */,
+				3D4337062C2DE4656DE5E541 /* GroceryModels.swift in Sources */,
+				35225B15AC5F84C819D405BE /* GroceryView.swift in Sources */,
+				DC2E8FEDA45349282E62CE43 /* GroceryViewModel.swift in Sources */,
+				C73396A464878187511CA98D /* HomeView.swift in Sources */,
+				5203E9852CE0463542180F9D /* MainTabView.swift in Sources */,
+				D77045374DE256BAFB775473 /* MealPlanService.swift in Sources */,
+				12884BBC4B4E1E6FC70E9037 /* MealPlanViewModel.swift in Sources */,
+				2192879D2161F6FF724DF78B /* NutriPlanAI.xcdatamodeld in Sources */,
+				D27CA20EF9E46A25CCD83EC0 /* NutriPlanAIApp.swift in Sources */,
+				95FF754B253276F6FED5B27C /* NutritionModels.swift in Sources */,
+				56456D92553C7812E295ACD4 /* OnboardingView.swift in Sources */,
+				13CA5BECCE68C4B1C62464EA /* OnboardingViewModel.swift in Sources */,
+				FEE3BB43846035F788EBD771 /* PaywallView.swift in Sources */,
+				84E2C8C480828238969E8856 /* PersistenceController.swift in Sources */,
+				21BB80244F517F4B8F26487B /* RootView.swift in Sources */,
+				EE224CD39ADD25228660E69C /* SettingsView.swift in Sources */,
+				2E20F559D90DE2DE174E720A /* SubscriptionService.swift in Sources */,
+				6455808EB4B47BBCA45AD48C /* WeekPlanView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		26B7485E79CD3903BBD806EF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2F9644712A12D0ADC4ED638F /* NutriPlanAI */;
+			targetProxy = 1A0333CAC1A3944A7DDC0D16 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3E30C69410F115D14F901F1E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.appleai.nutriplan.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NutriPlanAI.app/NutriPlanAI";
+			};
+			name = Release;
+		};
+		82D34D0BA70E2E381A4F7F7E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		8E715C1C79367CC05A703ADE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = NutriPlanAI/Sources/App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.appleai.nutriplan;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B2A1FE97B93B63D06507D580 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = NutriPlanAI/Sources/App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.appleai.nutriplan;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B9B9FAD8238FB21465030B07 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.appleai.nutriplan.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NutriPlanAI.app/NutriPlanAI";
+			};
+			name = Debug;
+		};
+		E644E409E9EEA78E2C0FF5F9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6968B4CD932A83C13DB06AF4 /* Build configuration list for PBXNativeTarget "NutriPlanAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8E715C1C79367CC05A703ADE /* Debug */,
+				B2A1FE97B93B63D06507D580 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		92A3D9E21324F39C8754A139 /* Build configuration list for PBXNativeTarget "NutriPlanAITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B9B9FAD8238FB21465030B07 /* Debug */,
+				3E30C69410F115D14F901F1E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D7916A3CF6742CE51B7C7D62 /* Build configuration list for PBXProject "NutriPlanAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E644E409E9EEA78E2C0FF5F9 /* Debug */,
+				82D34D0BA70E2E381A4F7F7E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		296FD36B61EE54590B8A2EB0 /* XCRemoteSwiftPackageReference "purchases-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/RevenueCat/purchases-ios";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		773A838A0D0937359C5DE34F /* RevenueCat */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 296FD36B61EE54590B8A2EB0 /* XCRemoteSwiftPackageReference "purchases-ios" */;
+			productName = RevenueCat;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+/* Begin XCVersionGroup section */
+		6E51A6D6BBA7C6919D1584E0 /* NutriPlanAI.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				315C63CADDE68B49D4F134C1 /* NutriPlanAI.xcdatamodel */,
+			);
+			currentVersion = 315C63CADDE68B49D4F134C1 /* NutriPlanAI.xcdatamodel */;
+			path = NutriPlanAI.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 4541075CB15F0CDC5F3D2B35 /* Project object */;
+}

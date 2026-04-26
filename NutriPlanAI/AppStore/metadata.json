@@ -1,0 +1,11 @@
+{
+  "app_name": "NutriPlan AI — Meal Planner",
+  "subtitle": "Weekly Recipes & Grocery Lists",
+  "bundle_id": "com.appleai.nutriplan",
+  "primary_category": "HEALTH_AND_FITNESS",
+  "keywords": "meal planner,AI meal plan,recipe planner,grocery list,keto meal plan,vegan meal plan,meal prep,nutrition tracker,healthy recipes,weekly planner",
+  "pricing": {
+    "monthly": {"price": 9.99, "product_id": "com.appleai.nutriplan.monthly"},
+    "annual": {"price": 59.99, "product_id": "com.appleai.nutriplan.annual", "trial_days": 3}
+  }
+}

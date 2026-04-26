@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="23305" systemVersion="24E5025f" minimumToolsVersion="Automatic" sourceLanguage="Swift" userDefinedModelVersionIdentifier="">
+    <entity name="SavedRecipe" representedClassName="SavedRecipe" syncable="YES" codeGenerationType="class">
+        <attribute name="id" optional="YES" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="name" optional="YES" attributeType="String"/>
+        <attribute name="recipeDescription" optional="YES" attributeType="String"/>
+        <attribute name="prepTimeMinutes" optional="YES" attributeType="Integer 16" usesScalarValueType="YES"/>
+        <attribute name="calories" optional="YES" attributeType="Integer 32" usesScalarValueType="YES"/>
+        <attribute name="proteinG" optional="YES" attributeType="Double" usesScalarValueType="YES"/>
+        <attribute name="carbsG" optional="YES" attributeType="Double" usesScalarValueType="YES"/>
+        <attribute name="fatG" optional="YES" attributeType="Double" usesScalarValueType="YES"/>
+        <attribute name="ingredientsJSON" optional="YES" attributeType="String"/>
+        <attribute name="stepsJSON" optional="YES" attributeType="String"/>
+        <attribute name="mealType" optional="YES" attributeType="String"/>
+        <attribute name="isFavorited" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="savedAt" optional="YES" attributeType="Date" usesScalarValueType="NO"/>
+    </entity>
+    <elements>
+        <element name="SavedRecipe" positionX="-63" positionY="-18" width="128" height="208"/>
+    </elements>
+</model>
