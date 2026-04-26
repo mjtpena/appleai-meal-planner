@@ -50,6 +50,17 @@
                ReferencedContainer = "container:NutriPlanAI.xcodeproj">
             </BuildableReference>
          </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "CB302246872223E6CCE5D89B"
+               BuildableName = "NutriPlanAIUITests.xctest"
+               BlueprintName = "NutriPlanAIUITests"
+               ReferencedContainer = "container:NutriPlanAI.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
       </Testables>
       <CommandLineArguments>
       </CommandLineArguments>

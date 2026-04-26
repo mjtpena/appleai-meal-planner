@@ -24,6 +24,7 @@
 		8FC8F6673467E4CFB1F9D9BE /* GroceryListService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6192E78E9D2BE90B9A2B6532 /* GroceryListService.swift */; };
 		95168DF4C8D0CB130FED5AC7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 15E74703369CF5AFF68430EE /* Assets.xcassets */; };
 		95FF754B253276F6FED5B27C /* NutritionModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4A825CA2543E06E9DA9EE91 /* NutritionModels.swift */; };
+		B540556E16C511F846DE270E /* NutriPlanAIUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B991369677B1E5BB845624 /* NutriPlanAIUITests.swift */; };
 		C56FBB8EE328AE839199CBF1 /* NutritionModelsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B29AB5C7F1CD4B5BE4BC6173 /* NutritionModelsTests.swift */; };
 		C73396A464878187511CA98D /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D12C908460478F82D7195453 /* HomeView.swift */; };
 		D27CA20EF9E46A25CCD83EC0 /* NutriPlanAIApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCDBFBB7BF64B3E2EB74B36A /* NutriPlanAIApp.swift */; };
@@ -41,6 +42,13 @@
 			remoteGlobalIDString = 2F9644712A12D0ADC4ED638F;
 			remoteInfo = NutriPlanAI;
 		};
+		235444CD794219E6C2409A85 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4541075CB15F0CDC5F3D2B35 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2F9644712A12D0ADC4ED638F;
+			remoteInfo = NutriPlanAI;
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
@@ -50,6 +58,7 @@
 		2287758252CC8C9EF8794CC5 /* WeekPlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeekPlanView.swift; sourceTree = "<group>"; };
 		236C99341367A7C8B3CDCF3C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		25C145C26D765305F7EB40EE /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		30B991369677B1E5BB845624 /* NutriPlanAIUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NutriPlanAIUITests.swift; sourceTree = "<group>"; };
 		315C63CADDE68B49D4F134C1 /* NutriPlanAI.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = NutriPlanAI.xcdatamodel; sourceTree = "<group>"; };
 		473752089AEDACBA95E2A77B /* MealPlanViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealPlanViewModel.swift; sourceTree = "<group>"; };
 		58CF7E8194AE0D45C0EFD1FC /* MealPlanViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealPlanViewModelTests.swift; sourceTree = "<group>"; };
@@ -61,6 +70,7 @@
 		8F0D1ABB82A86CDE5982879A /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
 		90F8A929FB7C44585B483892 /* OnboardingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingViewModel.swift; sourceTree = "<group>"; };
 		A5A95F60C5C05B36AA5EA0AC /* NutriPlanAI.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = NutriPlanAI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A7341669DB5DABD5BE4BC6AA /* NutriPlanAIUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = NutriPlanAIUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		ABA20EAD9DB4EE217B6E3D7E /* GroceryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroceryViewModel.swift; sourceTree = "<group>"; };
 		AE095E2C64070F7D4C195263 /* GroceryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroceryView.swift; sourceTree = "<group>"; };
 		B29AB5C7F1CD4B5BE4BC6173 /* NutritionModelsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NutritionModelsTests.swift; sourceTree = "<group>"; };
@@ -84,11 +94,21 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		002CB286E3EA6E8A5F181D56 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				30B991369677B1E5BB845624 /* NutriPlanAIUITests.swift */,
+			);
+			name = UITests;
+			path = NutriPlanAI/UITests;
+			sourceTree = "<group>";
+		};
 		179DDCFB5C6AEC43F44FC667 = {
 			isa = PBXGroup;
 			children = (
 				47C424A377DD1AEBF55D3596 /* NutriPlanAITests */,
 				A8F91682786049F9217FA566 /* Sources */,
+				002CB286E3EA6E8A5F181D56 /* UITests */,
 				E89F8E0E3EA0D51FC9211261 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -243,6 +263,7 @@
 			children = (
 				A5A95F60C5C05B36AA5EA0AC /* NutriPlanAI.app */,
 				68D66EE6B0CC9DF819BCAA9E /* NutriPlanAITests.xctest */,
+				A7341669DB5DABD5BE4BC6AA /* NutriPlanAIUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -295,6 +316,24 @@
 			productReference = 68D66EE6B0CC9DF819BCAA9E /* NutriPlanAITests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
+		CB302246872223E6CCE5D89B /* NutriPlanAIUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ECD570C46E7112DBF94BC0B1 /* Build configuration list for PBXNativeTarget "NutriPlanAIUITests" */;
+			buildPhases = (
+				447BB0256E6F8091F0665B3D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CBA1C00E26989CF0EE1C6DFB /* PBXTargetDependency */,
+			);
+			name = NutriPlanAIUITests;
+			packageProductDependencies = (
+			);
+			productName = NutriPlanAIUITests;
+			productReference = A7341669DB5DABD5BE4BC6AA /* NutriPlanAIUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -306,6 +345,9 @@
 				TargetAttributes = {
 					2F9644712A12D0ADC4ED638F = {
 						DevelopmentTeam = "";
+					};
+					CB302246872223E6CCE5D89B = {
+						TestTargetID = 2F9644712A12D0ADC4ED638F;
 					};
 				};
 			};
@@ -328,6 +370,7 @@
 			targets = (
 				2F9644712A12D0ADC4ED638F /* NutriPlanAI */,
 				76C88842FF03D267B5137438 /* NutriPlanAITests */,
+				CB302246872223E6CCE5D89B /* NutriPlanAIUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -350,6 +393,14 @@
 			files = (
 				352B060EE9D4E1A989CF6091 /* MealPlanViewModelTests.swift in Sources */,
 				C56FBB8EE328AE839199CBF1 /* NutritionModelsTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		447BB0256E6F8091F0665B3D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B540556E16C511F846DE270E /* NutriPlanAIUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -388,9 +439,31 @@
 			target = 2F9644712A12D0ADC4ED638F /* NutriPlanAI */;
 			targetProxy = 1A0333CAC1A3944A7DDC0D16 /* PBXContainerItemProxy */;
 		};
+		CBA1C00E26989CF0EE1C6DFB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2F9644712A12D0ADC4ED638F /* NutriPlanAI */;
+			targetProxy = 235444CD794219E6C2409A85 /* PBXContainerItemProxy */;
+		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		1C2F36FBE89A8A1DCA877E3F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.appleai.nutriplan.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = NutriPlanAI;
+			};
+			name = Debug;
+		};
 		3E30C69410F115D14F901F1E /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -523,6 +596,23 @@
 			};
 			name = Debug;
 		};
+		C00A22827351AA08388EDA0D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.appleai.nutriplan.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = NutriPlanAI;
+			};
+			name = Release;
+		};
 		E644E409E9EEA78E2C0FF5F9 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -612,6 +702,15 @@
 			buildConfigurations = (
 				E644E409E9EEA78E2C0FF5F9 /* Debug */,
 				82D34D0BA70E2E381A4F7F7E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		ECD570C46E7112DBF94BC0B1 /* Build configuration list for PBXNativeTarget "NutriPlanAIUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1C2F36FBE89A8A1DCA877E3F /* Debug */,
+				C00A22827351AA08388EDA0D /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;

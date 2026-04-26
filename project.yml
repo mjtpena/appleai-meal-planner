@@ -53,6 +53,19 @@ targets:
     dependencies:
       - target: NutriPlanAI
 
+  NutriPlanAIUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: NutriPlanAI/UITests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.appleai.nutriplan.uitests
+        TEST_TARGET_NAME: NutriPlanAI
+    dependencies:
+      - target: NutriPlanAI
+
 schemes:
   NutriPlanAI:
     build:
@@ -64,5 +77,6 @@ schemes:
       config: Debug
       targets:
         - NutriPlanAITests
+        - NutriPlanAIUITests
     archive:
       config: Release
