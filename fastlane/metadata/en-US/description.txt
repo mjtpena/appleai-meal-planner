@@ -1,0 +1,18 @@
+Your personal AI nutritionist creates a full week of delicious, healthy meals tailored just for you.
+
+NutriPlan AI takes the stress out of meal planning. Tell us your goals and dietary preferences, and we'll generate a personalized 7-day meal plan complete with recipes, macros, and a smart grocery list.
+
+FEATURES:
+• AI-generated 7-day meal plans
+• Supports keto, vegan, vegetarian, paleo, gluten-free
+• Auto-generated grocery lists by category
+• Macro & calorie tracking per meal
+• Share grocery list with family
+• Regenerate any meal you don't like
+• Works offline with sample plans
+
+SUBSCRIPTION:
+• Monthly: $9.99/month
+• Annual: $59.99/year (3-day free trial)
+
+Eat well, save time, feel great.

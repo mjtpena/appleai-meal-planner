@@ -1,0 +1,1 @@
+This app uses OpenAI API for AI features. An API key can be entered in the Settings tab after launch. The app works with sample data without an API key. No login required for core functionality.
