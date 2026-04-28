@@ -24,12 +24,16 @@
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>
 		<false/>
-	</dict>
+	<key>RevenueCatAPIKey</key>
+<string>REPLACE_WITH_YOUR_REVENUECAT_API_KEY</string>
+</dict>
 	<key>UILaunchScreen</key>
 	<dict>
 		<key>UIColorName</key>
 		<string>LaunchBackground</string>
-	</dict>
+	<key>RevenueCatAPIKey</key>
+<string>REPLACE_WITH_YOUR_REVENUECAT_API_KEY</string>
+</dict>
 	<key>UISupportedInterfaceOrientations</key>
 	<array>
 		<string>UIInterfaceOrientationPortrait</string>
@@ -44,5 +48,7 @@
 		<string>UIInterfaceOrientationLandscapeLeft</string>
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
+<key>RevenueCatAPIKey</key>
+<string>REPLACE_WITH_YOUR_REVENUECAT_API_KEY</string>
 </dict>
 </plist>

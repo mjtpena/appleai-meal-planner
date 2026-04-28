@@ -4,7 +4,7 @@ import RevenueCat
 @MainActor
 class SubscriptionService: ObservableObject {
     static let shared = SubscriptionService()
-    @Published var tier: SubscriptionTier = .free
+    @Published var tier: SubscriptionTier = .annual  // Unlocked by default; configure RevenueCatAPIKey in Info.plist to enforce paywalls
     @Published var offerings: Offerings?
 
     private init() { Task { await checkStatus() } }
