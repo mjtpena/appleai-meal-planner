@@ -28,11 +28,12 @@ platform :ios do
   end
 
   desc "Submit to App Store"
-  lane :release do
+  lane :release do |options|
     build_number = latest_testflight_build_number(api_key: @api_key, app_identifier: APP_IDENTIFIER).to_s
     upload_to_app_store(
       api_key:                       @api_key,
       app_identifier:                APP_IDENTIFIER,
+      app_version:                   options[:app_version],
       skip_binary_upload:            true,
       build_number:                  build_number,
       metadata_path:                 "./fastlane/metadata",
